@@ -1,0 +1,2 @@
+# Gesture-controlled-car-racing-game-using-a-2.4-inch-TFT-display-
+Race through traffic on a colorful 2.4 inch TFT display using hand gestures 🎮. An MPU-6050 motion tracking sensor on controller turns your tilts into left/right steering, and braking—no buttons or joystick required 🕹️. Powered by an Arduino Uno and Nano working together, the game renders the road, cars, and live score in real time.
